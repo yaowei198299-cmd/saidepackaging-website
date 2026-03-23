@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Packaging Printing | Paper Box, Gift Box, Bag</title>
+  <meta name="description" content="Professional custom packaging printing: paper box, gift box, cardboard box, shopping bag. OEM & ODM service.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+    body{background:#f7f7f7;color:#333}
+    header{background:#222;color:#fff;padding:20px 30px}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .hero{background:#1a1a1a;color:#fff;padding:60px 0;text-align:center}
+    .hero h1{font-size:32px;margin-bottom:15px}
+    .hero p{font-size:18px;opacity:.9}
+    .section{padding:50px 0}
+    .section h2{text-align:center;margin-bottom:30px;font-size:26px}
+    .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+    .product{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+    .product img{width:100%;height:200px;object-fit:cover}
+    .product .info{padding:15px}
+    .product h3{margin-bottom:8px}
+    .form-wrap{background:#fff;padding:30px;border-radius:8px;max-width:700px;margin:0 auto;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+    form input,form textarea{width:100%;margin-bottom:15px;padding:12px;border:1px solid #ddd;border-radius:4px}
+    button{background:#005ce6;color:#fff;border:none;padding:12px 25px;border-radius:4px;cursor:pointer}
+    footer{background:#222;color:#fff;text-align:center;padding:25px 0;margin-top:30px}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Packaging Printing Co.,Ltd.</h1>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Custom Packaging & Printing Solutions</h1>
+    <p>Paper Box | Gift Box | Cardboard Box | Shopping Bag | OEM & ODM</p >
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product">
+        < img src="images/box1.jpg" alt="Paper Box">
+        <div class="info">
+          <h3>Paper Box</h3>
+          <p>Custom size & logo printing</p >
+        </div>
+      </div>
+      <div class="product">
+        < img src="images/giftbox.jpg" alt="Gift Box">
+        <div class="info">
+          <h3>Gift Box</h3>
+          <p>High-end luxury packaging</p >
+        </div>
+      </div>
+      <div class="product">
+        < img src="images/bag.jpg" alt="Paper Bag">
+        <div class="info">
+          <h3>Paper Bag</h3>
+          <p>Shopping & gift bags</p >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Contact & Inquiry</h2>
+    <div class="form-wrap">
+      <!-- Netlify 原生表单，直接收邮件，不用后端！ -->
+      <form name="inquiry" method="POST" data-netlify="true">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="company" placeholder="Company Name">
+        <input type="text" name="product" placeholder="Product you need (Box/Bag/Gift Box...)">
+        <textarea name="message" rows="5" placeholder="Your requirements: material, size, quantity, design..."></textarea>
+        <button type="submit">Send Inquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Packaging Printing Co.,Ltd. © All rights reserved.</p >
+  </div>
+</footer>
+
+</body>
+</html>
