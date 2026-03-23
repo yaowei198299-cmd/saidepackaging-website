@@ -1,0 +1,3 @@
+# 把所有 www 流量 301 重定向到根域名
+https://www.saidepackaging.com/* https://saidepackaging.com/:splat 301!
+http://www.saidepackaging.com/*  https://saidepackaging.com/:splat 301!
